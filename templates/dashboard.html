@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+</head>
+<body>
+    <h1>Admin Dashboard</h1>
+
+    <h2>Users</h2>
+    <ul>
+        {% for u in users %}
+        <li>User: {{u[0]}} | Balance: {{u[1]}}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Orders</h2>
+    <ul>
+        {% for o in orders %}
+        <li>ID: {{o[0]}} | User: {{o[1]}} | Status: {{o[3]}}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
